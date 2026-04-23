@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /dashboard
+Disallow: /preview
+
+Sitemap: https://pregador-premium.netlify.app/sitemap.xml
